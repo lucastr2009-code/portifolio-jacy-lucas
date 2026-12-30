@@ -2,39 +2,38 @@
 /* ==========================================
    PORTFÓLIO ACADÊMICO - JACY LUCAS
    Folha de estilos CSS3
-   Cores: DVN.MULTIMARCAS
    ========================================== */
 
 
 /* VARIÁVEIS DO TEMA CLARO */
 
 :root {
-    --fundo: #f2f2f2;
+    --fundo: #f1f5f9;
     --superficie: #ffffff;
-    --texto: #151515;
-    --texto-secundario: #505050;
-    --primaria: #d60069;
-    --primaria-hover: #b80059;
+    --texto: #0f172a;
+    --texto-secundario: #475569;
+    --primaria: #2563eb;
+    --primaria-hover: #1d4ed8;
     --cabecalho: #ffffff;
-    --borda: #e0e0e0;
+    --borda: #e2e8f0;
     --sombra: 0 4px 15px rgba(0, 0, 0, 0.08);
-    --destaque: #ffe0ef;
+    --destaque: #dbeafe;
 }
 
 
 /* VARIÁVEIS DO TEMA ESCURO */
 
 body.dark-mode {
-    --fundo: #080808;
-    --superficie: #191919;
-    --texto: #ffffff;
-    --texto-secundario: #c0c0c0;
-    --primaria: #ff007f;
-    --primaria-hover: #ff409f;
-    --cabecalho: #080808;
-    --borda: #a80054;
-    --sombra: 0 4px 15px rgba(255, 0, 127, 0.15);
-    --destaque: #290016;
+    --fundo: #0f172a;
+    --superficie: #1e293b;
+    --texto: #f8fafc;
+    --texto-secundario: #cbd5e1;
+    --primaria: #60a5fa;
+    --primaria-hover: #93c5fd;
+    --cabecalho: #111827;
+    --borda: #334155;
+    --sombra: 0 4px 15px rgba(0, 0, 0, 0.25);
+    --destaque: #172554;
 }
 
 
@@ -272,7 +271,7 @@ button:focus-visible {
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 22px rgba(255, 0, 127, 0.12);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
 }
 
 .card h3 {
@@ -326,7 +325,7 @@ button:focus-visible {
 }
 
 body.dark-mode .botao {
-    color: #080808;
+    color: #0f172a;
 }
 
 .botao:disabled {
@@ -339,7 +338,7 @@ body.dark-mode .botao {
 /* CERTIFICADOS */
 
 #certificados .card {
-    border-top: 4px solid #ff007f;
+    border-top: 4px solid #16a34a;
 }
 
 #certificados .card h3 {
@@ -348,12 +347,12 @@ body.dark-mode .botao {
 
 #certificados .card .botao {
     margin-top: auto;
-    background-color: #d60069;
+    background-color: #15803d;
     color: #ffffff;
 }
 
 #certificados .card .botao:hover {
-    background-color: #b80059;
+    background-color: #166534;
 }
 
 #certificados > p:last-child {
@@ -421,26 +420,26 @@ body.dark-mode .botao {
 }
 
 .redes-sociais a[href*="wa.me"] {
-    background-color: #d60069;
+    background-color: #15803d;
     color: #ffffff;
 }
 
 .redes-sociais a[href*="mailto:"] {
-    background-color: #d60069;
+    background-color: #2563eb;
     color: #ffffff;
 }
 
 .redes-sociais a[href*="github.com"] {
-    background-color: #191919;
+    background-color: #24292f;
     color: #ffffff;
 }
 
 .redes-sociais a[href*="instagram.com"] {
     background: linear-gradient(
         45deg,
-        #a80054,
-        #d60069,
-        #ff007f
+        #b45309,
+        #be185d,
+        #7c3aed
     );
     color: #ffffff;
 }
