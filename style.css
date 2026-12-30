@@ -1,1 +1,602 @@
 
+
+/* ==========================================
+   PORTFÓLIO ACADÊMICO - JACY LUCAS
+   Folha de estilos CSS3
+   ========================================== */
+
+
+/* VARIÁVEIS DO TEMA CLARO */
+
+:root {
+    --fundo: #f1f5f9;
+    --superficie: #ffffff;
+    --texto: #0f172a;
+    --texto-secundario: #475569;
+    --primaria: #2563eb;
+    --primaria-hover: #1d4ed8;
+    --cabecalho: #ffffff;
+    --borda: #e2e8f0;
+    --sombra: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --destaque: #dbeafe;
+}
+
+
+/* VARIÁVEIS DO TEMA ESCURO */
+
+body.dark-mode {
+    --fundo: #0f172a;
+    --superficie: #1e293b;
+    --texto: #f8fafc;
+    --texto-secundario: #cbd5e1;
+    --primaria: #60a5fa;
+    --primaria-hover: #93c5fd;
+    --cabecalho: #111827;
+    --borda: #334155;
+    --sombra: 0 4px 15px rgba(0, 0, 0, 0.25);
+    --destaque: #172554;
+}
+
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 150px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.7;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+    color: var(--primaria);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--primaria);
+    outline-offset: 4px;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 4%;
+    background-color: var(--cabecalho);
+    border-bottom: 1px solid var(--borda);
+    box-shadow: var(--sombra);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--primaria);
+    white-space: nowrap;
+}
+
+
+/* MENU DE NAVEGAÇÃO */
+
+#menu {
+    flex: 1;
+}
+
+#menu ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 15px;
+}
+
+#menu a {
+    display: block;
+    color: var(--texto);
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+#menu a:hover {
+    color: var(--primaria);
+}
+
+
+/* BOTÃO DO MENU MOBILE */
+
+#menu-toggle {
+    display: none;
+    background: var(--superficie);
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 23px;
+}
+
+
+/* BOTÃO DE TEMA */
+
+#theme-toggle {
+    background: var(--superficie);
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 9px 14px;
+    font-size: 20px;
+    transition: transform 0.3s;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.08);
+}
+
+
+/* SEÇÕES DO PORTFÓLIO */
+
+.secao {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 65px 25px;
+    border-bottom: 1px solid var(--borda);
+}
+
+.secao h2 {
+    font-size: 30px;
+    margin-bottom: 28px;
+    color: var(--texto);
+}
+
+.secao h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin-top: 10px;
+    background-color: var(--primaria);
+    border-radius: 5px;
+}
+
+.secao p {
+    color: var(--texto-secundario);
+}
+
+
+/* PÁGINA INICIAL */
+
+.destaque {
+    max-width: none;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        var(--destaque),
+        var(--fundo)
+    );
+    padding: 80px 25px;
+}
+
+.apresentacao {
+    max-width: 850px;
+}
+
+.apresentacao h1 {
+    font-size: clamp(42px, 7vw, 65px);
+    color: var(--primaria);
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+.apresentacao h2 {
+    font-size: clamp(20px, 3vw, 28px);
+    margin-bottom: 20px;
+}
+
+.apresentacao h2::after {
+    margin: 15px auto;
+}
+
+.apresentacao p {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.apresentacao .botao {
+    margin: 10px 5px;
+}
+
+
+/* ORGANIZAÇÃO DOS CARTÕES */
+
+.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 24px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+/* CARTÕES INDIVIDUAIS */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--superficie);
+    border: 1px solid var(--borda);
+    border-top: 4px solid var(--primaria);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: var(--sombra);
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s,
+        background-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+    color: var(--primaria);
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.card ul {
+    padding-left: 20px;
+    color: var(--texto-secundario);
+}
+
+.card li {
+    margin-bottom: 8px;
+}
+
+.card .botao {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+
+/* BOTÕES E LINKS INTERATIVOS */
+
+.botao {
+    display: inline-block;
+    background-color: var(--primaria);
+    color: #ffffff;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color 0.3s,
+        transform 0.2s;
+}
+
+.botao:hover {
+    background-color: var(--primaria-hover);
+    transform: translateY(-2px);
+}
+
+body.dark-mode .botao {
+    color: #0f172a;
+}
+
+.botao:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* CERTIFICADOS */
+
+#certificados .card {
+    border-top: 4px solid #16a34a;
+}
+
+#certificados .card h3 {
+    margin-bottom: 18px;
+}
+
+#certificados .card .botao {
+    margin-top: auto;
+    background-color: #15803d;
+    color: #ffffff;
+}
+
+#certificados .card .botao:hover {
+    background-color: #166534;
+}
+
+#certificados > p:last-child {
+    font-size: 13px;
+    font-style: italic;
+}
+
+
+/* PROJETOS ACADÊMICOS E PROFISSIONAIS */
+
+.projeto {
+    position: relative;
+}
+
+.status {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: var(--destaque);
+    color: var(--primaria) !important;
+    font-size: 12px !important;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 5px 12px;
+    margin: 10px 0 18px;
+}
+
+
+/* CURRÍCULO */
+
+#curriculo {
+    text-align: center;
+}
+
+#curriculo h2::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#curriculo .botao {
+    margin-top: 15px;
+}
+
+
+/* CONTATO E REDES SOCIAIS */
+
+#contato {
+    text-align: center;
+}
+
+#contato h2::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#contato a:not(.botao):hover {
+    text-decoration: underline;
+}
+
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.redes-sociais a[href*="wa.me"] {
+    background-color: #15803d;
+    color: #ffffff;
+}
+
+.redes-sociais a[href*="mailto:"] {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.redes-sociais a[href*="github.com"] {
+    background-color: #24292f;
+    color: #ffffff;
+}
+
+.redes-sociais a[href*="instagram.com"] {
+    background: linear-gradient(
+        45deg,
+        #b45309,
+        #be185d,
+        #7c3aed
+    );
+    color: #ffffff;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    background-color: var(--cabecalho);
+    border-top: 1px solid var(--borda);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.rodape p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.rodape a {
+    display: inline-block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVIDADE - TABLETS E CELULARES */
+
+@media (max-width: 1100px) {
+
+    html {
+        scroll-padding-top: 95px;
+    }
+
+    .cabecalho {
+        padding: 15px 5%;
+    }
+
+    #menu-toggle {
+        display: block;
+        margin-left: auto;
+    }
+
+    #menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        max-height: 75vh;
+        overflow-y: auto;
+        background-color: var(--cabecalho);
+        border-bottom: 1px solid var(--borda);
+        box-shadow: var(--sombra);
+    }
+
+    #menu.ativo {
+        display: block;
+    }
+
+    #menu ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 20px;
+    }
+
+    #menu li {
+        width: 100%;
+        border-bottom: 1px solid var(--borda);
+    }
+
+    #menu a {
+        padding: 12px 10px;
+        font-size: 15px;
+    }
+
+}
+
+
+/* RESPONSIVIDADE - TELAS PEQUENAS */
+
+@media (max-width: 600px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .cabecalho {
+        gap: 10px;
+    }
+
+    .secao {
+        padding: 45px 18px;
+    }
+
+    .secao h2 {
+        font-size: 25px;
+    }
+
+    .destaque {
+        min-height: 65vh;
+        padding: 55px 20px;
+    }
+
+    .apresentacao h1 {
+        font-size: 40px;
+    }
+
+    .apresentacao h2 {
+        font-size: 21px;
+    }
+
+    .apresentacao p {
+        font-size: 16px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .apresentacao .botao,
+    .redes-sociais .botao {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .redes-sociais {
+        flex-direction: column;
+    }
+
+}
+
+
+/* ACESSIBILIDADE - REDUÇÃO DE ANIMAÇÕES */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+
+/* FIM DA FOLHA DE ESTILOS */
